@@ -1,6 +1,6 @@
 # Think Fast, Think Slow: Can GRPO Teach a Small LLM to Reason on a Token Budget?
 
-**Mohd Shahrukh** — XAI508 Natural Language Processing (Prof. Anh Tong), Korea University — Final project
+**Mohd Shahrukh** — XAI508 Natural Language Processing — Final project
 
 All numbers in this report are read from files in `results/` (evaluation) and `runs/` (training logs).
 Greedy decoding; GSM8K test questions 0–499; one seed (42).
