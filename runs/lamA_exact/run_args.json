@@ -1,0 +1,87 @@
+{
+  "args": {
+    "name": "lamA_exact",
+    "preset": "lite",
+    "model": "Qwen/Qwen2.5-0.5B-Instruct",
+    "lam": 0.5,
+    "mode": "exact",
+    "lr": 4e-05,
+    "beta": 0.02,
+    "temperature": 0.9,
+    "lora_r": 16,
+    "max_steps": null,
+    "per_device": null,
+    "accum": null,
+    "use_vllm": false,
+    "resume": true,
+    "seed": 42,
+    "report_to": "none"
+  },
+  "preset": {
+    "max_steps": 250,
+    "num_generations": 4,
+    "per_device": 16,
+    "accum": 2,
+    "max_completion_length": 320,
+    "budgets": [
+      50,
+      100,
+      150,
+      200,
+      250
+    ],
+    "save_steps": 25
+  },
+  "lora": {
+    "r": 16,
+    "lora_alpha": 32,
+    "lora_dropout": 0.05,
+    "task_type": "CAUSAL_LM",
+    "target_modules": [
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj",
+      "gate_proj",
+      "up_proj",
+      "down_proj"
+    ]
+  },
+  "grpo_config": {
+    "output_dir": "runs/lamA_exact",
+    "max_steps": 250,
+    "num_generations": 4,
+    "per_device_train_batch_size": 16,
+    "gradient_accumulation_steps": 2,
+    "max_completion_length": 320,
+    "learning_rate": 4e-05,
+    "lr_scheduler_type": "cosine",
+    "warmup_steps": 12,
+    "beta": 0.02,
+    "temperature": 0.9,
+    "loss_type": "dr_grpo",
+    "mask_truncated_completions": false,
+    "gradient_checkpointing": true,
+    "gradient_checkpointing_kwargs": {
+      "use_reentrant": false
+    },
+    "bf16": true,
+    "fp16": false,
+    "logging_steps": 1,
+    "save_steps": 25,
+    "save_total_limit": 3,
+    "seed": 42,
+    "report_to": "none",
+    "remove_unused_columns": false,
+    "use_vllm": false
+  },
+  "versions": {
+    "torch": "2.14.0+cu126",
+    "transformers": "5.26.0",
+    "trl": "1.19.0",
+    "peft": "0.22.0",
+    "vllm": null
+  },
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "torch.bfloat16"
+}
