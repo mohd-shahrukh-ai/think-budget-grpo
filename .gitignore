@@ -1,0 +1,64 @@
+# ---- Python (based on GitHub's Python template) ----
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+build/
+dist/
+*.egg-info/
+.eggs/
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.env
+.env.*
+.venv/
+venv/
+env/
+
+# ---- local Python install and logs ----
+.pyenv/
+logs/
+nohup.out
+
+# ---- model weights, adapters, checkpoints (upload final adapters to Releases instead) ----
+runs/**/checkpoint-*/
+runs/**/final/
+runs/*/README.md
+runs/smoke/
+results/smoke/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.gguf
+*.onnx
+
+# ---- datasets and archives ----
+data/
+datasets/
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+export/
+
+# ---- working notes and slides (not part of the code release) ----
+prompt.txt
+PROGRESS.md
+SPEAKER_SCRIPT*.md
+QA_PREP.md
+SLIDES_OUTLINE.md
+make_presentation.py
+make_slide_figures.py
+figures/slides/
+*.pptx
+think_budget_presentation.pdf
+slides/
+.claude/
+CLAUDE.md
