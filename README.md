@@ -1,6 +1,6 @@
 # Think Fast, Think Slow: can GRPO teach a small LLM to reason on a token budget?
 
-Final project for XAI508 Natural Language Processing (Korea University).
+Final project for XAI508 Natural Language Processing.
 
 I write a token budget B into the prompt ("keep your whole response within B tokens") and train
 Qwen2.5-Instruct models with GRPO + LoRA on GSM8K so that the answer length follows B. The reward gives points
