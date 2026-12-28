@@ -1,0 +1,28 @@
+{
+  "train_seconds": {
+    "lam0": 5546.3,
+    "lamA": 4777.5,
+    "lamA_exact": 5579.2,
+    "lamA_exact_nocap": 5453.7,
+    "smoke": 48.1,
+    "q15_exact_nocap": 6566.9,
+    "q15_lam0": 6555.2
+  },
+  "eval_seconds": {
+    "base": 555.7,
+    "lam0": 410.1,
+    "lamA": 342.5,
+    "lamA_exact": 446.7,
+    "lamA_exact_nocap": 352.1,
+    "smoke": 23.2,
+    "base15": 587.1,
+    "q15_exact_nocap": 630.9,
+    "q15_lam0": 546.8
+  },
+  "logged_gpu_hours": 10.67,
+  "unlogged_estimate_gpu_hours": 0.3,
+  "unlogged_note": "short jobs without a timing file: first smoke run + resume test, 6-step lite timing run, two format probes, vLLM test, nocap 2-step check, demo check (~15 min in total); 1.5B demo check (generation at B=50/200 + UI launch, ~3 min, run alongside q15_lam0 training)",
+  "total_gpu_hours_estimate": 10.97,
+  "gpu": "1 x NVIDIA RTX 3090 (24 GB), physical GPU 3",
+  "note_model_size": "base15 / q15_exact_nocap / q15_lam0 (Qwen2.5-1.5B-Instruct) added 2026-12-05; eval seconds = generation time only"
+}

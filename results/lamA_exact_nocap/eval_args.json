@@ -1,0 +1,26 @@
+{
+  "args": {
+    "name": "lamA_exact_nocap",
+    "model": "Qwen/Qwen2.5-0.5B-Instruct",
+    "adapter": "runs/lamA_exact_nocap/final",
+    "n": 500,
+    "budgets": "50,100,150,200,300,400",
+    "skip_no_budget": false,
+    "max_new_tokens": 700,
+    "engine": "auto",
+    "batch_size": 128
+  },
+  "engine": "hf",
+  "n_questions": 500,
+  "settings": [
+    "none",
+    "50",
+    "100",
+    "150",
+    "200",
+    "300",
+    "400"
+  ],
+  "generation_seconds": 352.1,
+  "finished": "2026-12-04 23:36:26"
+}

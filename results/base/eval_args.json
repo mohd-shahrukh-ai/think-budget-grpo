@@ -1,0 +1,26 @@
+{
+  "args": {
+    "name": "base",
+    "model": "Qwen/Qwen2.5-0.5B-Instruct",
+    "adapter": null,
+    "n": 500,
+    "budgets": "50,100,150,200,300,400",
+    "skip_no_budget": false,
+    "max_new_tokens": 700,
+    "engine": "auto",
+    "batch_size": 128
+  },
+  "engine": "hf",
+  "n_questions": 500,
+  "settings": [
+    "none",
+    "50",
+    "100",
+    "150",
+    "200",
+    "300",
+    "400"
+  ],
+  "generation_seconds": 555.7,
+  "finished": "2026-12-04 17:09:56"
+}

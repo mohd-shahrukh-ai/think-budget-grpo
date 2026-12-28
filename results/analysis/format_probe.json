@@ -1,0 +1,29 @@
+{
+  "settings": {
+    "n": 128,
+    "G": 4,
+    "seed": 0,
+    "max_new_tokens": 320,
+    "batch": 32
+  },
+  "counts": {
+    "samples": 512,
+    "hash_number": 11,
+    "boxed": 138,
+    "correct_hash_only": 5,
+    "correct_hash_or_boxed": 86,
+    "correct_lenient": 168,
+    "groups": 128,
+    "groups_with_signal_hash_only": 11,
+    "groups_with_signal_hash_or_boxed": 80
+  },
+  "rates": {
+    "hash_number": 0.0215,
+    "boxed": 0.2695,
+    "correct_hash_only": 0.0098,
+    "correct_hash_or_boxed": 0.168,
+    "correct_lenient": 0.3281,
+    "groups_with_signal_hash_only": 0.0859,
+    "groups_with_signal_hash_or_boxed": 0.625
+  }
+}

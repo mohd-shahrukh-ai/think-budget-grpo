@@ -1,0 +1,37 @@
+what,value,ci_lo,ci_hi
+base no budget,0.482,0.442,0.528
+base budgeted (pooled 50-400),0.312,0.281,0.348
+lam0 no budget,0.498,0.454,0.542
+lam0 budgeted (pooled 50-400),0.5013,0.4607,0.5433
+lamA no budget,0.46,0.418,0.506
+lamA budgeted (pooled 50-400),0.4487,0.41,0.491
+lamA_exact no budget,0.498,0.454,0.542
+lamA_exact budgeted (pooled 50-400),0.4993,0.4597,0.5407
+lamA_exact_nocap no budget,0.48,0.436,0.526
+lamA_exact_nocap budgeted (pooled 50-400),0.502,0.4607,0.545
+base15 no budget,0.556,0.514,0.6
+base15 budgeted (pooled 50-400),0.54,0.5073,0.5717
+q15_lam0 no budget,0.778,0.74,0.814
+q15_lam0 budgeted (pooled 50-400),0.7597,0.7283,0.7927
+q15_exact_nocap no budget,0.762,0.724,0.798
+q15_exact_nocap budgeted (pooled 50-400),0.718,0.689,0.7463
+lam0 budgeted − base no budget,0.0193,-0.0227,0.061
+lam0 budgeted − base budgeted,0.1893,0.152,0.226
+lamA budgeted − base no budget,-0.0333,-0.0763,0.008
+lamA budgeted − base budgeted,0.1367,0.097,0.1743
+lamA budgeted − lam0 budgeted,-0.0527,-0.0883,-0.018
+lamA_exact budgeted − base no budget,0.0173,-0.0267,0.0583
+lamA_exact budgeted − base budgeted,0.1873,0.148,0.2247
+lamA_exact budgeted − lam0 budgeted,-0.002,-0.033,0.0287
+lamA_exact_nocap budgeted − base no budget,0.02,-0.0213,0.0603
+lamA_exact_nocap budgeted − base budgeted,0.19,0.149,0.23
+lamA_exact_nocap budgeted − lam0 budgeted,0.0007,-0.0323,0.0333
+q15_exact_nocap budgeted − base15 no budget,0.162,0.1203,0.202
+q15_exact_nocap budgeted − base15 budgeted,0.178,0.1497,0.2063
+q15_exact_nocap budgeted − lamA_exact_nocap budgeted,0.216,0.1823,0.2497
+base15 no budget − base no budget,0.074,0.02,0.124
+base15 budgeted − base budgeted,0.228,0.1867,0.2663
+q15_exact_nocap budgeted − q15_lam0 budgeted,-0.0417,-0.0643,-0.019
+q15_exact_nocap no budget − q15_lam0 no budget,-0.016,-0.048,0.018
+q15_lam0 budgeted − base15 no budget,0.2037,0.158,0.2483
+q15_lam0 budgeted − base15 budgeted,0.2197,0.1883,0.2527

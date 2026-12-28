@@ -1,0 +1,26 @@
+{
+  "args": {
+    "name": "q15_lam0",
+    "model": "Qwen/Qwen2.5-1.5B-Instruct",
+    "adapter": "runs/q15_lam0/final",
+    "n": 500,
+    "budgets": "50,100,150,200,300,400",
+    "skip_no_budget": false,
+    "max_new_tokens": 700,
+    "engine": "auto",
+    "batch_size": 128
+  },
+  "engine": "hf",
+  "n_questions": 500,
+  "settings": [
+    "none",
+    "50",
+    "100",
+    "150",
+    "200",
+    "300",
+    "400"
+  ],
+  "generation_seconds": 546.8,
+  "finished": "2026-12-05 05:34:16"
+}
