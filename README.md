@@ -63,7 +63,7 @@ vs difficulty, training curves, model size). Example answers are in `figures/exa
 ## How it works
 
 - **Prompt.** The user message is the question plus: "You have a thinking budget of B tokens. Reason step by step
-  but keep your whole response within B tokens, then write the final answer on the last line as: #### <number>".
+  but keep your whole response within B tokens, then write the final answer on the last line as: `#### <number>`".
   Training budgets are drawn from {50, 100, 150, 200, 250}.
 - **Reward.** +1.0 for a correct answer, +0.2 for a readable final answer, and -λ * penalty for the budget.
   Ceiling penalty: max(0, n - B) / B. Target penalty: |n - B| / B. By default the penalty is capped at 1.
